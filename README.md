@@ -18,6 +18,7 @@ This project demonstrates **end-to-end platform engineering**, combining:
 - Configured **AWS EKS + RDS integration**
 - Understood and applied **IRSA (IAM Roles for Service Accounts)** for secure AWS access
 - Worked with **Kubernetes manifests, ingress, services, and overlays**
+- Configure Claude Desktop or the MCP client to use the MCP server
 - Validated **end-to-end service connectivity and API routing**
 - Tested deployments, debugged issues, and verified platform health
 
@@ -52,6 +53,27 @@ This project demonstrates **end-to-end platform engineering**, combining:
 ### 📈 Scalability
 - Horizontal Pod Autoscaling (HPA)
 - Multi-environment deployment (EKS + MicroK8s)
+---
+
+## 🧩 MCP Local Server Setup
+
+This project also requires a local MCP server for Claude/Desktop or another MCP-compatible client to interact with platform tools.
+
+### Purpose
+The local MCP server exposes tools and capabilities that allow the AI assistant or client to communicate with platform services in a structured way.
+
+### High-Level Setup
+1. Install the MCP server dependencies
+2. Start the local MCP server on your machine
+3. Configure the MCP client (such as Claude Desktop) to point to the local server
+4. Confirm the tools are visible and callable from the client
+5. Verify end-to-end integration with the deployed platform services
+
+### Verification
+- MCP server starts without errors
+- Claude/Desktop detects the configured MCP server
+- Tools are listed successfully
+- Tool calls reach the expected backend services
 
 ---
 
@@ -139,6 +161,7 @@ mcp-project/
 5. Install cert-manager
 6. Create secrets
 7. Deploy using ArgoCD
+8. Configure Claude Desktop or the MCP client to use the MCP server
 
 ---
 
@@ -149,32 +172,6 @@ mcp-project/
 - API endpoints return `200`
 - IRSA works (control-plane can call AWS APIs)
 - TLS certificate issued successfully
-
----
-
-## 📌 Resume Highlights
-
-- Deployed **10-service AI microservices platform** on AWS EKS using GitOps  
-- Implemented **IRSA for secure AWS access (no static credentials)**  
-- Built **GitOps pipeline with ArgoCD (7-wave deployment strategy)**  
-- Integrated **LLM-based AI services using OpenAI APIs**  
-- Designed scalable system with **HPA, ingress routing, and observability**
-
----
-
-## 🎯 Interview Explanation
-
-> This was a guided project where I worked on implementing and understanding a production-grade cloud-native AI platform. I focused on Kubernetes deployment, GitOps workflows, AWS integration, and system architecture. I am continuing to extend it further with additional improvements.
-
----
-
-## 🚀 Future Improvements
-
-- Add CI/CD pipeline (GitHub Actions)
-- Add Trivy security scanning
-- Add Grafana dashboards
-- Add Terraform for full infra automation
-- Add load testing & performance metrics
 
 ---
 
