@@ -6,7 +6,7 @@ MCP Platform is a **production-grade cloud-native AI microservices system** depl
 This project demonstrates **end-to-end platform engineering**, combining:
 - Kubernetes + GitOps
 - Cloud security (IRSA, IAM, JWT)
-- AI/LLM integration (OpenAI GPT models)
+- AI/LLM integration (Claude Sonnet 4.6)
 - Microservices architecture
 - Observability and scalability
 
